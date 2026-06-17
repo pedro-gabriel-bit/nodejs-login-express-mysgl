@@ -8,10 +8,10 @@ require("dotenv").config();
 
 // crando a conexao com o banco de dados
 const conexao = mysql.createPool({
-  host: process.env.BD_HOST,
+  host: process.env.DB_HOST,
   user: process.env.DB_USER,
   password: process.env.DB_PASSWORD,
-  database: process.env.DB_NOME
+  database: process.env.DB_NAME
 })
 
 // exporta a conexao

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Login</title>
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Login</h1>
+      <p>Entre com os dados cadastrados</p>
+      <div id="mensagem"></div>
+      <form action="/login" method="post" autocomplete="off">
+        <label for="email">E-mail</label>
+        <input type="email" name="email" id="email" placeholder="Digite seu e-mail" required>
+        <label for="senha">Senha</label>
+        <input type="password" name="senha" id="senha" placeholder="Digite seua senha" required>
+        <button type="submit">Entar</button>
+      </form>
+      <p class="texto-link">
+        ainda nao tem conta?
+        <a href="/cadastro.html">Criar cadastro</a>
+      </p>
+    </section>
+  </main>
+  <script src="js/login.js"></script>
+</body>
+</html>
